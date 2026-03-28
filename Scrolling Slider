@@ -1,0 +1,95 @@
+
+  <style>
+    @keyframes slides {
+      0% {
+        transform: translateX(0);
+      }
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    .logos {
+      overflow: hidden;
+      padding: 30px 0;
+      white-space: nowrap;
+      position: relative;
+    }
+
+    .logos:before,
+    .logos:after {
+      position: absolute;
+      top: 0;
+      content: '';
+      width: 200px;
+      height: 100%;
+    }
+
+    .logos:before {
+      left: 0;
+     
+    }
+
+    .logos:after {
+      right: 0;
+     
+    }
+
+    .logo_item {
+      display: inline-block;
+      animation: 75s slides infinite linear !important;
+    }
+
+    .logos:hover .logo_item {
+      animation-play-state: paused;
+    }
+
+    .logo_item img {
+      height: 75px !important;
+      width: 150px !important;
+      margin: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="logos">
+    <div class="logo_item">
+      <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573bd95f3e5bf4120c7d32.png" alt="1">
+      <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573e451b05334342969a09.png" alt="2">
+            <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573bd95f3e5bd5080c7d33.png" alt="6">
+      <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573bd93df5ba1432dea0bc.png" alt="3">
+      <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573bd9c721dfa75b938caf.png" alt="4">
+          <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573caa2b584a1f60da818e.png" alt="7">
+    
+   
+      <!-- Duplicate the images to loop seamlessly -->
+ <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573bd95f3e5bf4120c7d32.png" alt="1">
+      <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573e451b05334342969a09.png" alt="2">
+            <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573bd95f3e5bd5080c7d33.png" alt="6">
+      <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573bd93df5ba1432dea0bc.png" alt="3">
+      <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573bd9c721dfa75b938caf.png" alt="4">
+          <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573caa2b584a1f60da818e.png" alt="7">
+ <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573bd95f3e5bf4120c7d32.png" alt="1">
+      <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573e451b05334342969a09.png" alt="2">
+            <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573bd95f3e5bd5080c7d33.png" alt="6">
+      <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573bd93df5ba1432dea0bc.png" alt="3">
+      <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573bd9c721dfa75b938caf.png" alt="4">
+          <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573caa2b584a1f60da818e.png" alt="7">
+    
+  <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573bd95f3e5bf4120c7d32.png" alt="1">
+      <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573e451b05334342969a09.png" alt="2">
+            <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573bd95f3e5bd5080c7d33.png" alt="6">
+      <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573bd93df5ba1432dea0bc.png" alt="3">
+      <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573bd9c721dfa75b938caf.png" alt="4">
+          <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573caa2b584a1f60da818e.png" alt="7">
+     <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573bd95f3e5bf4120c7d32.png" alt="1">
+      <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573e451b05334342969a09.png" alt="2">
+            <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573bd95f3e5bd5080c7d33.png" alt="6">
+      <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573bd93df5ba1432dea0bc.png" alt="3">
+      <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573bd9c721dfa75b938caf.png" alt="4">
+          <img src="https://storage.googleapis.com/msgsndr/0RMKqqLpefL1zlruoO2P/media/68573caa2b584a1f60da818e.png" alt="7">
+
+    </div>
+  </div>
+</body>
+</html>
